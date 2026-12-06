@@ -75,7 +75,7 @@ crop-yield-forecast/
 └── README.md
 ```
 
-## How to Run
+## how to run
 
 1. Create and activate a virtual environment.
 2. Install dependencies: `pip install -r requirements.txt`
